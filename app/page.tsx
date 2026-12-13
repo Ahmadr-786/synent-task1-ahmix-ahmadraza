@@ -295,8 +295,7 @@ export default function Home() {
       </section>
 
       <footer className="text-center py-8 border-t border-white/10 text-sm text-zinc-500">
-        <p>© 2025 <span className="gradient-text font-bold">AHMIX</span> — Ahmad Raza.</p>
-      </footer>
+<p>© 2025 <span className="gradient-text font-bold">AHMIX</span> — Ahmad Raza. All rights reserved.</p>      </footer>
     </main>
   );
 }
