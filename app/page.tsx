@@ -164,7 +164,7 @@ export default function Home() {
             {typed}<span className="animate-pulse text-[var(--cyan)]">|</span>
           </h2>
           <p className="text-zinc-400 max-w-md mb-8 leading-relaxed text-lg">
-            I create modern digital experiences through creative design and clean, responsive web development.
+            I create modern digital experiences through creative Design and Clean, responsive web development.
           </p>
           <div className="flex flex-wrap gap-4 mb-8">
             <a href="#projects" className="glow-btn text-lg !py-3 !px-8">Explore My Work</a>
